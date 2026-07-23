@@ -1,0 +1,7 @@
+node_modules/
+dist/
+tools/raw-alt/
+tools/raw-v3/
+tools/shots-out/
+.chrome-tmp/
+.chrome-verify*/
